@@ -18,15 +18,16 @@ Pico (or Pico W, Pico 2, Pico 2 W) and the Adafruit TinyUSB library. The touchpa
 PS/2 device on GP0 (data) and GP1 (clock), read with a clock interrupt.
 Arduino IDE settings: Tools > USB Stack = Adafruit TinyUSB
 
-Synopsys touchpads often have round test points on the circuit board designated with a T and a number.
+Synaptics touchpads often have round test points on the circuit board designated with a T and a number.
 Typical pinouts are:
 Clock = T10. If T10 is not present or doesn't work, try T12 or T5.
 Data = T11. If T11 is not present or doesn't work, try T13, T9, or T6.
 Ground = T23 or solder to the Ground Plane.
 Power = T22. This test point provides an RC power filter. You can skip the power filter at T20.
-Assume power is 3.3 volts.
-If working with a 5 volt touchpad, you must pass the clock and data signals through a level translator
-because the Pico is not 5 volt tolerant. 
+Try searching for laptop schematics or information about your touchpad to determine if it runs on 5 volts
+or 3.3 volts. If you're not sure, use 3.3 volts and try all combinations of the clock and data test points.  
+If you run the touchpad at 5 volts, you must pass the clock and data signals through a level translator
+like the Adafruit 757 because the Pico is not 5 volt tolerant. 
 */
 
 #include <Adafruit_TinyUSB.h>
@@ -80,7 +81,7 @@ bool waitPS2Clock(int level, unsigned long start, unsigned long timeoutMs) {
 }
 
 // Standard PS/2 Open-Drain Writing Implementation (host to touchpad).
-// Every wait has a timeout so a missing or unresponsive touchpad can't hang the keyboard.
+// Every wait has a timeout so a missing or unresponsive touchpad can't hang.
 // Returns true if the touchpad clocked in the byte and sent its acknowledge bit.
 bool writePS2Byte(uint8_t value) {
   const unsigned long TIMEOUT_MS = 30;
