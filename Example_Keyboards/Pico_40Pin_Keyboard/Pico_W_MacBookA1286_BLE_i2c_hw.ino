@@ -62,6 +62,7 @@ bool lastKeyState[NUM_ROWS][NUM_COLS] = {false}; // this creates a 2D array fill
 // keep track of when a key has been pressed so it only sends the key once and not constantly until released. 
 
 bool fn_pressed = false; // Tracks if the Fn key is currently held down
+bool sentAsMedia[NUM_ROWS][NUM_COLS] = {false}; // F key was pressed with Fn, so its release is not sent as an F key
 
 // --- HARDWARE I2C FUNCTIONS FOR THE MCP23018 PORT EXPANDER ---
 // GP2 (SDA) and GP3 (SCL) are connected to the Pico's I2C1 hardware block, so
@@ -162,35 +163,26 @@ void loop() {
           lastKeyState[r][c] = currentPressed;
           continue; // Skip standard keyboard processing for this key slot
         }
-        // --- INTERCEPT F10 KEY (Row 8, Col 4) WHEN FN IS HELD --------MUTE
-        if (r == 8 && c == 4 && fn_pressed) {
-          if (currentPressed) { // Only trigger on the downward press
-            KeyboardBLE.consumerPress(KEY_MUTE);
+        // --- FN MEDIA KEYS: with Fn held, F10 = Mute, F11 = Volume Down, F12 = Volume Up ---
+        uint16_t mediaKey = 0;
+        if (r == 8 && c == 4) mediaKey = KEY_MUTE;              // F10 (Row 8, Col 4)
+        if (r == 0 && c == 4) mediaKey = KEY_VOLUME_DECREMENT;  // F11 (Row 0, Col 4)
+        if (r == 0 && c == 6) mediaKey = KEY_VOLUME_INCREMENT;  // F12 (Row 0, Col 6)
+        if (mediaKey != 0) {
+          if (currentPressed && fn_pressed) { // F key pressed while Fn is held: send the media key
+            KeyboardBLE.consumerPress(mediaKey);
             delay(20); // Give the BLE radio stack time to safely transmit the state change
             KeyboardBLE.consumerRelease(); // Releases all active consumer/media key presses
+            sentAsMedia[r][c] = true; // remember so the release is not sent as an F key
+            lastKeyState[r][c] = currentPressed;
+            continue; // Skip sending the standard F key
           }
-          lastKeyState[r][c] = currentPressed;
-          continue; // Skip sending standard KEY_F10
-        }
-        // --- INTERCEPT F11 KEY (Row 0, Col 4) WHEN FN IS HELD --------VOLUME DECREASE
-        if (r == 0 && c == 4 && fn_pressed) {
-          if (currentPressed) { // Only trigger on the downward press
-            KeyboardBLE.consumerPress(KEY_VOLUME_DECREMENT);
-            delay(20); // Give the BLE radio stack time to safely transmit the state change
-            KeyboardBLE.consumerRelease(); // Releases all active consumer/media key presses
+          if (!currentPressed && sentAsMedia[r][c]) { // release of a key that was sent as a media key
+            sentAsMedia[r][c] = false; // nothing to send, even if Fn was let go first
+            lastKeyState[r][c] = currentPressed;
+            continue;
           }
-          lastKeyState[r][c] = currentPressed;
-          continue; // Skip sending standard KEY_F10
-        }
-        // --- INTERCEPT F12 KEY (Row 0, Col 6) WHEN FN IS HELD --------VOLUME INCREASE
-        if (r == 0 && c == 6 && fn_pressed) {
-          if (currentPressed) { // Only trigger on the downward press
-            KeyboardBLE.consumerPress(KEY_VOLUME_INCREMENT);
-            delay(20); // Give the BLE radio stack time to safely transmit the state change
-            KeyboardBLE.consumerRelease(); // Releases all active consumer/media key presses
-          }
-          lastKeyState[r][c] = currentPressed;
-          continue; // Skip sending standard KEY_F10
+          // otherwise it is a normal F key press or release (pressed without Fn)
         }
         // --- STANDARD MATRIX KEY PROCESSING ---
         uint8_t standardKey = keymap[r][c]; // save the name of the newly pressed (or released) key from the matrix
