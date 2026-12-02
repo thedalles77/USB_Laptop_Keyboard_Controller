@@ -12,7 +12,7 @@
     },
     "backlight": {
         "driver": "pwm",
-        "pin": "GP4",
+        "pin": "GP26",
         "levels": 8
     },
     "features": {
