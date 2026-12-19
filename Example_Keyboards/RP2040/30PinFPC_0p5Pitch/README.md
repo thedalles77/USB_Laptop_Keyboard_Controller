@@ -9,6 +9,9 @@ connector that accepts cables with contacts on **either the top or the bottom**.
 is wired to its own RP2040 GPIO, so any keyboard matrix with up to 30 row/column lines can be scanned without
 a port expander. The board is powered and connected to the computer through a USB-C connector.
 
+For keyboards with 28 or fewer pins, the cable can be shifted over in the connector to free up two GPIOs,
+which are brought out to a header together with 3.3V, 5V and ground for adding a PS/2 touchpad.
+
 All parts except the optional headers are surface mount and were placed by JLCPCB using their
 **Economic PCBA** service.
 
@@ -45,8 +48,10 @@ All parts except the optional headers are surface mount and were placed by JLCPC
 | Keyboard connector | XFCN F0504-H-30-20T-R, 30 pin, 0.5mm pitch, right angle, top or bottom contact, flip lock |
 | I/O | GPIO0 - GPIO29 routed to FPC pins 1 - 30 |
 | Buttons | BOOT (enter USB bootloader) and RESET |
-| Headers (optional) | J1: GP0, GP1, 3.3V, GND - J2: 5V test point - J3: SWD debug (SWCLK, GND, SWDIO, RUN) |
-| PCB | 2 layer, 1.0mm thick, 34.6mm x 56.4mm, four 2.7mm (M2.5) mounting holes |
+| Headers (optional) | J1: GP0, GP1, 3.3V, GND (touchpad or auxiliary I/O) - J2: 5V - J3: SWD debug (SWCLK, GND, SWDIO, RUN) |
+| Touchpad support | PS/2 clock/data on GP0/GP1 when the keyboard cable has 28 or fewer pins |
+| PCB | 2 layer, 1.0mm thick, lead free HASL, 34.6mm x 56.4mm, four 2.7mm (M2.5) mounting holes |
+| Cost | $60 for 5 assembled boards with economy shipping (Dec 2026) |
 | Design tool | KiCad 10 |
 
 ---
@@ -165,18 +170,62 @@ Notes:
 - GPIO0 and GPIO1 are also brought out to J1 (see below). If the keyboard uses FPC pins 1 and 2, do not
   connect anything else to J1's GP0 and GP1 pins.
 
+### Keyboards with 28 or Fewer Pins
+A narrower keyboard cable does not need a different connector. A cable with 28 or fewer contacts can be
+inserted into the 30 pin connector **pushed all the way to the right** (toward pin 30), so its contacts
+land on FPC pins 3 - 30 and leave FPC pins 1 and 2 empty. The flip lock still clamps the cable firmly.
+
+This frees **GPIO0 and GPIO1** for other uses through header J1, for example a PS/2 touchpad
+(see [Adding a PS/2 Touchpad](#adding-a-ps2-touchpad)). In the firmware, the keyboard's pin 1 then maps
+to GPIO2, pin 2 to GPIO3, and so on.
+
+Take care to line the cable up so each contact sits squarely on one connector pin before closing the
+lock, and check it with a magnifier. A cable shifted by half a pin will short adjacent lines.
+
 ---
 
 ## Headers and Test Points
 
 | Ref | Pins | Use |
 |---|---|---|
-| **J1** | GP1, GP0, 3.3V, GND | General purpose header. GP0/GP1 are UART0 TX/RX by default, handy for serial debug messages, or they can drive Caps Lock / Num Lock LEDs. 3.3V can power a small LED or sensor. |
-| **J2** | 5V | Test point on the USB VBUS supply. |
+| **J1** | GP1, GP0, 3.3V, GND | Auxiliary I/O. Usable when the keyboard cable is shifted off FPC pins 1 and 2 (see [Keyboards with 28 or Fewer Pins](#keyboards-with-28-or-fewer-pins)). Its main purpose is a PS/2 clock/data bus to a touchpad, powered from the 3.3V pin. GP0/GP1 can also be used for a UART (serial debug messages) or Caps Lock / Num Lock LEDs. |
+| **J2** | 5V | USB VBUS supply. Powers a 5 volt touchpad, together with a level translator for the clock and data lines. |
 | **J3** | SWCLK, GND, SWDIO, RUN | Serial Wire Debug header. Pins 1-3 are in the same order as the Raspberry Pi Pico debug pins, so a Raspberry Pi Debug Probe or picoprobe cable plugs straight on. Pin 4 (RUN) lets the probe reset the chip. |
 
 All three headers use standard 0.1 inch (2.54mm) through-hole pads and are **not installed by JLCPCB**.
 Solder in header pins or wires only if you need them.
+
+### Adding a PS/2 Touchpad
+Many laptop touchpads use a PS/2 style interface: a **clock** line, a **data** line, power, and ground.
+Both signal lines are open-drain, so either end can pull them low and pull-up resistors hold them high.
+J1 and J2 provide everything needed to add one of these touchpads alongside the keyboard:
+
+**3.3 volt touchpad**
+| Touchpad | Controller board |
+|---|---|
+| Clock | J1 GP0 |
+| Data | J1 GP1 |
+| VCC | J1 3.3V |
+| GND | J1 GND |
+
+The RP2040's internal pull-ups can be enabled in firmware. For long wires or noisy setups, add external
+4.7k - 10k pull-ups from clock and data to 3.3V.
+
+**5 volt touchpad**
+
+Many older touchpads need 5 volts. Power the touchpad from **J2 (5V)** and **J1 GND**, but **do not
+connect its clock and data lines directly to GP0/GP1**. The RP2040's I/O pins are not 5 volt tolerant.
+Use a small bidirectional level translator between them, such as a common BSS138 two-channel level
+shifter module, or two BSS138 MOSFETs wired as follows for each line:
+- Gate to 3.3V
+- Source to GP0 (or GP1), with a 10k pull-up to 3.3V
+- Drain to the touchpad clock (or data), with a 10k pull-up to 5V
+
+The translator's 3.3V side is powered from J1 and its 5V side from J2.
+
+**Current limits:** the XC6206 regulator supplies at most 200mA for the whole board at 3.3 volts. The 5 volt
+pin is USB VBUS, which a USB port normally limits to 500mA. A touchpad typically draws only a few mA to tens
+of mA, so either supply has plenty of margin.
 
 ---
 
@@ -274,8 +323,8 @@ The [production](production) folder has everything JLCPCB needs. It was created 
 ### PCB Options
 - Layers: **2**
 - PCB thickness: **1.0mm** (same price as 1.6mm)
-- Surface finish: lead free HASL works fine. ENIG costs more but gives flatter pads for the 0.4mm pitch
-  RP2040 and 0.5mm pitch FPC connector.
+- Surface finish: **lead free HASL** was used for these boards and works fine with the 0.4mm pitch RP2040
+  and 0.5mm pitch FPC connector. ENIG gives flatter pads but cost about $25 more for this order.
 - Everything else can be left at the default settings.
 
 ### Assembly Options
@@ -286,12 +335,16 @@ The [production](production) folder has everything JLCPCB needs. It was created 
 - Check the placement preview, especially pin 1 of U1, U3, U4, D1, and the crystal, and the
   orientation of FPC1 and USBC1.
 
+### Cost
+Five assembled boards with lead free HASL, Economic PCBA, and economy shipping cost **$60** in total
+(December 2026), about $12 per board.
+
 ---
 
 ## Hand Soldered Parts
 After the boards arrive, solder these only if you need them:
-- **J1** - 4 pin 0.1 inch header (GP1, GP0, 3.3V, GND)
-- **J2** - 1 pin header or wire for the 5V test point
+- **J1** - 4 pin 0.1 inch header (GP1, GP0, 3.3V, GND), for a 3.3V touchpad or other auxiliary use
+- **J2** - 1 pin header or wire for the 5V test point, for a 5V touchpad
 - **J3** - 4 pin 0.1 inch header for SWD debugging
 - **R6** - 0603 10k ohm resistor (normally left off)
 
