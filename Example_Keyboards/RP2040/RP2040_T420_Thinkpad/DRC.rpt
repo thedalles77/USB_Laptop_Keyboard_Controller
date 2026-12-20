@@ -1,0 +1,178 @@
+** Drc report for RP2040_T420_Thinkpad.kicad_pcb **
+** Created on 2026-12-20T14:26:35 **
+** Report includes: Errors, Warnings **
+
+** Found 40 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(137.4000 mm, 62.6000 mm): Rectangle on Edge.Cuts
+    @(153.0300 mm, 62.0100 mm): Segment of USBC1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(137.4000 mm, 62.6000 mm): Rectangle on Edge.Cuts
+    @(161.9700 mm, 62.0100 mm): Segment of USBC1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.0500 mm, 79.0000 mm): Circle of R5 on F.Silkscreen
+    @(145.3000 mm, 79.0700 mm): Pad 1 [Net-(SW2-A)] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7900 mm, 96.1600 mm): Circle of C12 on F.Silkscreen
+    @(150.8700 mm, 95.9100 mm): Pad 1 [GND] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.9200 mm, 92.2500 mm): Circle of C5 on F.Silkscreen
+    @(151.0000 mm, 92.0000 mm): Pad 1 [GND] of C5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.0000 mm, 86.7100 mm): Circle of R10 on F.Silkscreen
+    @(146.0700 mm, 86.4600 mm): Pad 1 [/GP0] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.5000 mm, 71.4500 mm): Circle of R4 on F.Silkscreen
+    @(152.4300 mm, 71.7000 mm): Pad 1 [Net-(USBC1-CC2)] of R4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.2000 mm, 77.6500 mm): Circle of C14 on F.Silkscreen
+    @(153.2800 mm, 77.4000 mm): Pad 1 [GND] of C14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(146.0000 mm, 91.3500 mm): Circle of R9 on F.Silkscreen
+    @(146.0700 mm, 91.1000 mm): Pad 1 [/GP1] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(159.9500 mm, 102.2000 mm): Circle of C9 on F.Silkscreen
+    @(159.7000 mm, 102.1200 mm): Pad 1 [GND] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(158.7500 mm, 102.1000 mm): Circle of C11 on F.Silkscreen
+    @(158.5000 mm, 102.0200 mm): Pad 1 [GND] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(157.5500 mm, 102.0000 mm): Circle of R7 on F.Silkscreen
+    @(157.3000 mm, 101.9300 mm): Pad 1 [Net-(C1-Pad2)] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(163.7000 mm, 113.0500 mm): Circle of C20 on F.Silkscreen
+    @(163.6200 mm, 113.3000 mm): Pad 1 [GND] of C20 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.8500 mm, 105.0000 mm): Circle of C2 on F.Silkscreen
+    @(153.6000 mm, 104.9200 mm): Pad 1 [Net-(U1-XIN)] of C2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(159.8500 mm, 105.0000 mm): Circle of C1 on F.Silkscreen
+    @(159.6000 mm, 104.9200 mm): Pad 1 [GND] of C1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.7300 mm, 116.8500 mm): Circle of R13 on F.Silkscreen
+    @(149.8000 mm, 116.6000 mm): Pad 1 [/GP11] of R13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7300 mm, 115.0500 mm): Circle of R14 on F.Silkscreen
+    @(150.6600 mm, 115.3000 mm): Pad 1 [/PWR_LED] of R14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.7000 mm, 113.7500 mm): Circle of R15 on F.Silkscreen
+    @(150.6300 mm, 114.0000 mm): Pad 1 [/MUTE_LED] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0500 mm, 111.8000 mm): Circle of R11 on F.Silkscreen
+    @(149.8000 mm, 111.7300 mm): Pad 1 [/TP_DATA] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(161.8700 mm, 110.1600 mm): Circle of R12 on F.Silkscreen
+    @(161.9400 mm, 109.9100 mm): Pad 1 [GND] of R12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.5500 mm, 111.8000 mm): Circle of R8 on F.Silkscreen
+    @(151.3000 mm, 111.7300 mm): Pad 1 [/TP_CLK] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.1000 mm, 91.7500 mm): Circle of C15 on F.Silkscreen
+    @(164.0200 mm, 92.0000 mm): Pad 1 [GND] of C15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(164.1000 mm, 90.2500 mm): Circle of C16 on F.Silkscreen
+    @(164.0200 mm, 90.5000 mm): Pad 1 [GND] of C16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(161.0500 mm, 73.5000 mm): Circle of C3 on F.Silkscreen
+    @(160.8000 mm, 73.4200 mm): Pad 1 [GND] of C3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(163.1700 mm, 71.2700 mm): Circle of R3 on F.Silkscreen
+    @(163.2400 mm, 71.0200 mm): Pad 1 [Net-(USBC1-CC1)] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(171.2500 mm, 72.5000 mm): Circle of C4 on F.Silkscreen
+    @(171.0000 mm, 72.4200 mm): Pad 1 [GND] of C4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(162.9100 mm, 96.6600 mm): Circle of C8 on F.Silkscreen
+    @(162.9900 mm, 96.4100 mm): Pad 1 [+3V3] of C8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(161.2500 mm, 87.5000 mm): Circle of C6 on F.Silkscreen
+    @(161.5000 mm, 87.5800 mm): Pad 1 [GND] of C6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(162.4500 mm, 87.5000 mm): Circle of C13 on F.Silkscreen
+    @(162.7000 mm, 87.5800 mm): Pad 1 [GND] of C13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(160.5500 mm, 88.5000 mm): Circle of R2 on F.Silkscreen
+    @(160.3000 mm, 88.4300 mm): Pad 1 [Net-(U1-USB_DM)] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(157.3500 mm, 86.5000 mm): Circle of C17 on F.Silkscreen
+    @(157.6000 mm, 86.5800 mm): Pad 1 [GND] of C17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(156.1500 mm, 86.5000 mm): Circle of C10 on F.Silkscreen
+    @(156.4000 mm, 86.5800 mm): Pad 1 [GND] of C10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(159.3500 mm, 88.5000 mm): Circle of R1 on F.Silkscreen
+    @(159.1000 mm, 88.4300 mm): Pad 1 [Net-(U1-USB_DP)] of R1 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1000 mm; actual 0.0349 mm)
+    Rule: Pad to Silkscreen; warning
+    @(153.0300 mm, 69.8600 mm): Circle of USBC1 on F.Silkscreen
+    @(153.1700 mm, 68.8100 mm): PTH pad 1 [GND] of USBC1
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1000 mm; actual 0.0280 mm)
+    Rule: Pad to Silkscreen; warning
+    @(147.6000 mm, 75.2000 mm): Circle of R6 on F.Silkscreen
+    @(148.0000 mm, 75.2500 mm): Pad 1 [+3V3] of R6 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1000 mm; actual 0.0773 mm)
+    Rule: Pad to Silkscreen; warning
+    @(153.0300 mm, 65.7200 mm): Segment of USBC1 on F.Silkscreen
+    @(153.1700 mm, 64.6300 mm): PTH pad 2 [GND] of USBC1
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1000 mm; actual 0.0773 mm)
+    Rule: Pad to Silkscreen; warning
+    @(161.9700 mm, 65.7200 mm): Segment of USBC1 on F.Silkscreen
+    @(161.8300 mm, 64.6300 mm): PTH pad 3 [GND] of USBC1
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1000 mm; actual 0.0100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(163.4000 mm, 111.2000 mm): Circle of C19 on F.Silkscreen
+    @(163.3000 mm, 111.6000 mm): Pad 1 [/RESET+] of C19 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1000 mm; actual 0.0100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(163.2000 mm, 74.1000 mm): Circle of C18 on F.Silkscreen
+    @(162.8000 mm, 74.0000 mm): Pad 1 [GND] of C18 on F.Cu
+[silk_overlap]: Silkscreen clearance (rule 'Pad to Silkscreen' clearance 0.1000 mm; actual 0.0100 mm)
+    Rule: Pad to Silkscreen; warning
+    @(169.4000 mm, 73.1000 mm): Circle of C7 on F.Silkscreen
+    @(169.0000 mm, 73.0000 mm): Pad 1 [GND] of C7 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

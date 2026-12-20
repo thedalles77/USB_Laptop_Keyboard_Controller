@@ -1,0 +1,64 @@
+ERC report (2026-12-20T13:39:37, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(5700 mils, 2450 mils): Symbol U1 Pin 50 [DVDD, Bidirectional, Line]
+    @(5900 mils, 2150 mils): Symbol #FLG04 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(5800 mils, 2450 mils): Symbol U1 Pin 23 [DVDD, Bidirectional, Line]
+    @(5900 mils, 2150 mils): Symbol #FLG04 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6000 mils, 2450 mils): Symbol U1 Pin 45 [VREG_VOUT, Bidirectional, Line]
+    @(5900 mils, 2150 mils): Symbol #FLG04 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6150 mils, 2450 mils): Symbol U1 Pin 44 [VREG_IN, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6350 mils, 2450 mils): Symbol U1 Pin 49 [IOVDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6450 mils, 2450 mils): Symbol U1 Pin 42 [IOVDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6500 mils, 6450 mils): Symbol U1 Pin 57 [GND, Bidirectional, Line]
+    @(700 mils, 800 mils): Symbol #FLG02 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6550 mils, 2450 mils): Symbol U1 Pin 33 [IOVDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6650 mils, 2450 mils): Symbol U1 Pin 22 [IOVDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6750 mils, 2450 mils): Symbol U1 Pin 10 [IOVDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6850 mils, 2450 mils): Symbol U1 Pin 1 [IOVDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(7000 mils, 2450 mils): Symbol U1 Pin 48 [USB_VDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(7150 mils, 2450 mils): Symbol U1 Pin 43 [ADC_AVDD, Bidirectional, Line]
+    @(4450 mils, 1750 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+
+ ** ERC messages: 13  Errors 0  Warnings 13
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
