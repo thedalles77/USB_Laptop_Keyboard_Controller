@@ -1,4 +1,4 @@
-# RP2040 Laptop Keyboard Controller – Lenovo ThinkPad T420 (also T61)
+# RP2040 Laptop Keyboard Controller – Lenovo ThinkPad T420/X220 (also T60)
 
 This folder contains the complete KiCad design and the JLCPCB fabrication/assembly files for a small
 USB keyboard controller built around the Raspberry Pi RP2040 microcontroller. It turns a **Lenovo ThinkPad
@@ -15,7 +15,7 @@ All 30 RP2040 GPIOs are used:
 - **2 GPIOs** talk to the TrackPoint over its PS/2 clock and data lines through a 3.3V to 5V level translator
 - **3 GPIOs** drive the Caps Lock, Mute, and Power LEDs
 
-The **ThinkPad T61 keyboard** uses the same style of 40 pin connector and is expected to work with this board
+The **ThinkPad T60 series keyboard** uses the same style of 40 pin connector and is expected to work with this board
 as well (not yet tested). It has no LEDs, so the three LED GPIOs are simply left unused.
 
 All parts except the keyboard connector and the optional headers are surface mount and are placed by
