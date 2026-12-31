@@ -89,7 +89,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 100 100)
 		(grid_origin 100 100)
 		(pcbplotparams
@@ -20191,6 +20190,18 @@
 		(at 187.98 117.08 0)
 		(layer "F.SilkS")
 		(uuid "3471cac5-0162-4dc2-a345-12347030d9f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RP2354B Laptop Keyboard Controller\n2 x 20 Header Pins for FPC Adapter Board"
+		(at 142.9 101.57 90)
+		(layer "F.SilkS")
+		(uuid "2e51cb05-8e17-4a25-b68a-d4d1fbb8c6f5")
 		(effects
 			(font
 				(size 1 1)
