@@ -89,7 +89,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 100 100)
 		(grid_origin 100 100)
 		(pcbplotparams
@@ -12219,6 +12218,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19754,6 +19754,18 @@
 		(at 180.86 105.91 0)
 		(layer "F.SilkS")
 		(uuid "46c4292c-c930-49e9-b33e-122318c3e953")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RP2354B Laptop Keyboard Controller\n40 Pin 0.5mm Pitch FPC Connector"
+		(at 148.96 114.1 90)
+		(layer "F.SilkS")
+		(uuid "e45d61f5-0e68-4ce8-97b0-1d72bc1e0d8c")
 		(effects
 			(font
 				(size 1 1)
