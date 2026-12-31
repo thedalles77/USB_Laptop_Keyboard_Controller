@@ -1,0 +1,337 @@
+ERC report (2026-12-30T16:03:50, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(750 mils, 1750 mils): Symbol #PWR046 [GND]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(900 mils, 1100 mils): Symbol USBC1 Pin 1 [EH, Unspecified, Line]
+    @(900 mils, 1200 mils): Symbol USBC1 Pin 2 [EH, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(900 mils, 1200 mils): Symbol USBC1 Pin 2 [EH, Unspecified, Line]
+    @(900 mils, 1300 mils): Symbol USBC1 Pin 3 [EH, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(900 mils, 1300 mils): Symbol USBC1 Pin 3 [EH, Unspecified, Line]
+    @(900 mils, 1400 mils): Symbol USBC1 Pin 4 [EH, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(900 mils, 1400 mils): Symbol USBC1 Pin 4 [EH, Unspecified, Line]
+    @(750 mils, 1750 mils): Symbol #PWR046 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(1600 mils, 1100 mils): Symbol USBC1 Pin B1A12 [GND, Unspecified, Line]
+    @(1850 mils, 800 mils): Symbol #PWR047 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(1600 mils, 1200 mils): Symbol USBC1 Pin B4A9 [VBUS, Unspecified, Line]
+    @(2050 mils, 1050 mils): Symbol #PWR026 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(1600 mils, 1300 mils): Symbol USBC1 Pin B5 [CC2, Unspecified, Line]
+    @(2100 mils, 2300 mils): Symbol R6 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(1600 mils, 1500 mils): Symbol USBC1 Pin B6 [DP2, Unspecified, Line]
+    @(2850 mils, 1500 mils): Symbol D1 Pin 6 [6, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(1600 mils, 1600 mils): Symbol USBC1 Pin A7 [DN1, Unspecified, Line]
+    @(1600 mils, 1800 mils): Symbol USBC1 Pin B7 [DN2, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(1600 mils, 1700 mils): Symbol USBC1 Pin A6 [DP1, Unspecified, Line]
+    @(1600 mils, 1500 mils): Symbol USBC1 Pin B6 [DP2, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(1600 mils, 1800 mils): Symbol USBC1 Pin B7 [DN2, Unspecified, Line]
+    @(2850 mils, 900 mils): Symbol D1 Pin 4 [4, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(1600 mils, 1900 mils): Symbol USBC1 Pin A5 [CC1, Unspecified, Line]
+    @(1850 mils, 2300 mils): Symbol R4 Pin 1 [1, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(1600 mils, 2100 mils): Symbol USBC1 Pin A4B9 [VBUS, Unspecified, Line]
+    @(1600 mils, 1200 mils): Symbol USBC1 Pin B4A9 [VBUS, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(1600 mils, 2200 mils): Symbol USBC1 Pin A1B12 [GND, Unspecified, Line]
+    @(1600 mils, 2250 mils): Symbol #PWR048 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(1600 mils, 2250 mils): Symbol #PWR048 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(1850 mils, 800 mils): Symbol #PWR047 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(1850 mils, 2800 mils): Symbol #PWR045 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(2100 mils, 2800 mils): Symbol #PWR044 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(2550 mils, 1600 mils): Symbol #PWR051 [GND]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(2950 mils, 2250 mils): Symbol C23 Pin 2 [2, Unspecified, Line]
+    @(3700 mils, 2100 mils): Symbol U4 Pin 3 [Vin, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(2950 mils, 2650 mils): Symbol C23 Pin 1 [1, Unspecified, Line]
+    @(2950 mils, 2750 mils): Symbol #PWR043 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(2950 mils, 2750 mils): Symbol #PWR043 [GND]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(3500 mils, 2250 mils): Symbol C5 Pin 2 [2, Unspecified, Line]
+    @(3700 mils, 2100 mils): Symbol U4 Pin 3 [Vin, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(3500 mils, 2650 mils): Symbol C5 Pin 1 [1, Unspecified, Line]
+    @(3500 mils, 2750 mils): Symbol #PWR032 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(3500 mils, 2750 mils): Symbol #PWR032 [GND]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(3700 mils, 2100 mils): Symbol U4 Pin 3 [Vin, Unspecified, Line]
+    @(2850 mils, 1200 mils): Symbol D1 Pin 5 [5, Passive, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(4300 mils, 1300 mils): Symbol #PWR028 [GND]
+[pin_to_pin]: Pins of type Unspecified and Power output are connected
+    ; warning
+    @(4500 mils, 1900 mils): Symbol U4 Pin 2 [Vout, Unspecified, Line]
+    @(4500 mils, 1800 mils): Symbol #FLG03 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(4500 mils, 2300 mils): Symbol U4 Pin 1 [GND, Unspecified, Line]
+    @(4500 mils, 2400 mils): Symbol #PWR031 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(4500 mils, 2400 mils): Symbol #PWR031 [GND]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(4700 mils, 2050 mils): Symbol C24 Pin 2 [2, Unspecified, Line]
+    @(4500 mils, 1900 mils): Symbol U4 Pin 2 [Vout, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(4700 mils, 2450 mils): Symbol C24 Pin 1 [1, Unspecified, Line]
+    @(4700 mils, 2550 mils): Symbol #PWR029 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(4700 mils, 2550 mils): Symbol #PWR029 [GND]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(5050 mils, 2050 mils): Symbol C25 Pin 2 [2, Unspecified, Line]
+    @(5050 mils, 1750 mils): Symbol #PWR017 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(5050 mils, 2450 mils): Symbol C25 Pin 1 [1, Unspecified, Line]
+    @(5050 mils, 2550 mils): Symbol #PWR022 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(5050 mils, 2550 mils): Symbol #PWR022 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(5300 mils, 5150 mils): Symbol #PWR036 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(5300 mils, 5650 mils): Symbol #PWR041 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(5300 mils, 6150 mils): Symbol #PWR035 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(5400 mils, 2150 mils): Symbol #PWR050 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(5500 mils, 9550 mils): Symbol #PWR7 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(5950 mils, 8850 mils): Symbol C3 [Capacitors | MLCC | M1005/RP-01C89...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(5950 mils, 9450 mils): Symbol C4 [Capacitors | MLCC | M1005/RP-01C89...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(6100 mils, 6950 mils): Symbol #PWR21 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(6350 mils, 9150 mils): Symbol X1 [Frequency_Timing | Crystals/RP-01G...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(6650 mils, 2850 mils): Symbol #PWR027 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(6950 mils, 8150 mils): Symbol #PWR030 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(7000 mils, 3600 mils): Symbol #PWR037 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(7050 mils, 9450 mils): Symbol R2 [Resistors | Chip | M1005/RP-019A1P...]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(7200 mils, 2600 mils): Symbol SW2 Pin 2 [B, Unspecified, Line]
+    @(7200 mils, 3100 mils): Symbol R5 Pin 2 [2, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(7200 mils, 3000 mils): Symbol SW2 Pin 1 [A, Unspecified, Line]
+    @(7200 mils, 3100 mils): Symbol R5 Pin 2 [2, Passive, Line]
+[lib_symbol_mismatch]: Symbol 'TS-1187A-B-A-B' doesn't match copy in library 'easyeda2kicad'
+    ; warning
+    @(7300 mils, 2800 mils): Symbol SW2 [TS-1187A-B-A-B]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(7450 mils, 8150 mils): Symbol #PWR012 [PWR_NET]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(7500 mils, 2600 mils): Symbol SW2 Pin 4 [D, Unspecified, Line]
+    @(7750 mils, 2800 mils): Symbol #PWR015 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(7500 mils, 3000 mils): Symbol SW2 Pin 3 [C, Unspecified, Line]
+    @(7750 mils, 2800 mils): Symbol #PWR015 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(7750 mils, 2800 mils): Symbol #PWR015 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(7800 mils, 5700 mils): Symbol U1 [Integrated_Circuits | Microcontrol...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(7900 mils, 3600 mils): Symbol #PWR034 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(8150 mils, 8150 mils): Symbol #PWR042 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(8200 mils, 2200 mils): Symbol R7 [Resistors | Chip | M1005/RP-01C89V...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(8550 mils, 1700 mils): Symbol R8 [Resistors | Chip | M1005/RP-01C89V...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(8700 mils, 3350 mils): Symbol L1 [Inductors | Fixed | M2016/RP-01GY5...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(8850 mils, 950 mils): Symbol #PWR08 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(9050 mils, 2900 mils): Symbol #PWR16 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(9050 mils, 3350 mils): Symbol C7 [Capacitors | MLCC | M1005/RP-019A1...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(9200 mils, 1300 mils): Symbol C12 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(9500 mils, 2650 mils): Symbol #PWR033 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(9500 mils, 3350 mils): Symbol C6 [Capacitors | MLCC | M1005/RP-019A1...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(9500 mils, 3700 mils): Symbol #PWR14 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(9650 mils, 1300 mils): Symbol C13 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(10100 mils, 1300 mils): Symbol C14 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(10300 mils, 4750 mils): Symbol #PWR040 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(10300 mils, 5650 mils): Symbol #PWR039 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(10300 mils, 6650 mils): Symbol #PWR025 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(10500 mils, 5750 mils): Symbol #PWR038 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(10550 mils, 1300 mils): Symbol C15 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(10550 mils, 3400 mils): Symbol #PWR13 [PWR_NET]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(10550 mils, 3650 mils): Symbol R3 [Resistors | Chip | M1005/RP-019A1P...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(10550 mils, 4250 mils): Symbol C9 [Capacitors | MLCC | M1005/RP-019A1...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(10550 mils, 4400 mils): Symbol #PWR19 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(11000 mils, 1300 mils): Symbol C16 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(11350 mils, 3600 mils): Symbol #PWR023 [PWR_NET]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(11350 mils, 3750 mils): Symbol C19 Pin 2 [2, Unspecified, Line]
+    @(11350 mils, 3600 mils): Symbol #PWR023 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(11350 mils, 4150 mils): Symbol C19 Pin 1 [1, Unspecified, Line]
+    @(11350 mils, 4250 mils): Symbol #PWR024 Pin 1 [Power input, Line]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(11350 mils, 4250 mils): Symbol #PWR024 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(11450 mils, 1300 mils): Symbol C17 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(11900 mils, 1300 mils): Symbol C18 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(12050 mils, 3000 mils): Symbol #PWR049 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(12350 mils, 1300 mils): Symbol C20 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(12800 mils, 1300 mils): Symbol C21 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(12800 mils, 1650 mils): Symbol #PWR09 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(13250 mils, 1300 mils): Symbol C22 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(14100 mils, 1300 mils): Symbol C8 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(14100 mils, 1700 mils): Symbol #PWR18 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(14550 mils, 1300 mils): Symbol C10 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI_DB'
+    ; warning
+    @(15000 mils, 1300 mils): Symbol C11 [Capacitors | MLCC | M1005/RP-01BJ9...]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'RPI - Power'
+    ; warning
+    @(15350 mils, 950 mils): Symbol #PWR20 [PWR_NET]
+
+ ** ERC messages: 98  Errors 0  Warnings 98
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
