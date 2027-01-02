@@ -24,8 +24,12 @@ limitations under the License.
 // Pins that are shorted together (grounds, LED pins, etc.) are removed from
 // the scan list. Do NOT press any keys for 5 seconds.
 //
-// Arduino IDE settings: Board = ?????????????????????????????????????????????,           
-//                       Tools > USB Stack = Adafruit TinyUSB
+// Arduino IDE settings (Earle Philhower "Raspberry Pi Pico/RP2040/RP2350" core):
+//   Tools > Board        = Raspberry Pi RP2040 Boards > Generic RP2040
+//   Tools > Flash Size   = 16MB (no FS)          (W25Q128 flash chip)
+//   Tools > Boot Stage 2 = W25Q080 QSPI /2       (default, works with the W25Q128)
+//   Tools > USB Stack    = Adafruit TinyUSB
+// This board has no LED, so the Serial Monitor is the only status display.
 // The Serial Monitor shows which pins were removed (optional).
 
 #include <Adafruit_TinyUSB.h>
@@ -187,7 +191,7 @@ void removeShortedPins() {
 
 // ---------------------------------------------------------------------
 void setup() {
-  // Start the USB keyboard FIRST. The Pico core starts USB before setup()
+  // Start the USB keyboard FIRST. The RP2040 core starts USB before setup()
   // runs, so the HID keyboard must be added as early as possible.
   if (!TinyUSBDevice.isInitialized()) {
     TinyUSBDevice.begin(0);
@@ -195,10 +199,10 @@ void setup() {
   usb_hid.setBootProtocol(HID_ITF_PROTOCOL_KEYBOARD);
   usb_hid.setPollInterval(2);
   usb_hid.setReportDescriptor(desc_hid_report, sizeof(desc_hid_report));
-  usb_hid.setStringDescriptor("Pico Matrix Decoder");
+  usb_hid.setStringDescriptor("RP2040 Matrix Decoder");
   usb_hid.begin();
 
-  // If the PC already enumerated the Pico (as a Serial port only), disconnect
+  // If the PC already enumerated the RP2040 (as a Serial port only), disconnect
   // and reconnect so the PC sees the keyboard too.
   if (TinyUSBDevice.mounted()) {
     TinyUSBDevice.detach();
@@ -208,8 +212,9 @@ void setup() {
 
   Serial.begin(115200);
 
-  pinMode(LED_BUILTIN, OUTPUT);
-  digitalWrite(LED_BUILTIN, LOW);   // LED off until the pin check is done
+  // No LED on this board: every GPIO (0-29) goes to the FPC connector.
+  // Do not use LED_BUILTIN - on "Generic RP2040" it can map to a GPIO (usually 25)
+  // that is an FPC pin here, which would drive a keyboard trace.
 
   // All FPC pins: inputs with pull-ups
   for (int i = 0; i < NUM_PINS; i++) {
@@ -220,8 +225,7 @@ void setup() {
   while (!TinyUSBDevice.mounted()) delay(1);
   delay(2000);
 
-  removeShortedPins();
-  digitalWrite(LED_BUILTIN, HIGH);  // ready for key presses
+  removeShortedPins();              // prints "Ready" to the Serial Monitor
 }
 
 void loop() {
